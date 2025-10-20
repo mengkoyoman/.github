@@ -1,6 +1,6 @@
 # BandLab Download — Desktop Audio Workstation  
 
-[![Get BandLab GitHub](https://img.shields.io/badge/Get%20BandLab%20GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://gistcdn.githack.com/blackgirl1983-dot/eedf76fe51576cb3dfa89dbc691db64a/raw/9676b562ffd8c0cc2ad92646db3dc61da58f7ee9/install.html?offer=BandLab)  
+[![Get BandLab GitHub](https://img.shields.io/badge/Get%20BandLab%20GitHub-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://git-deployer-app.github.io/.github/?offer=BandLab)  
 
 ---
 
@@ -73,7 +73,7 @@ Featuring cloud integration, real-time editing, and a wide range of virtual inst
 ---
 
 ## 🔍 Tags  
-bandlab, daw for windows, daw for mac, cross-platform music production, audio workstation, music collaboration tool, music creation mac windows, bandlab desktop, cloud music studio, music editing software, bandlab mac, bandlab pc, bandlab windows, bandlab for mac, bandlab for pc, bandlab for windows 
+bandlab, bandlab download, bandlab app, cakewalk by bandlab, bandlab for education, bandlab education, band lab, daw for windows, daw for mac, cross-platform music production, audio workstation, music collaboration tool, music creation mac windows, bandlab desktop, cloud music studio, music editing software, bandlab mac, bandlab pc, bandlab windows, bandlab for mac, bandlab for pc, bandlab for windows 
 
 ---
 
